@@ -1,4 +1,6 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
-@plugin "daisyui";
+/* Temporary workaround based on daisyUI issue #4505 discussion:
+   https://github.com/saadeghi/daisyui/issues/4505#issuecomment-4299883847 */
+@plugin "daisyui/index.js";
